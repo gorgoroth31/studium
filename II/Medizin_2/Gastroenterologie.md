@@ -902,9 +902,47 @@ Da ja noch Nährstoffe im Darm bleiben, bauen die Darmbakterien diese ab und bil
 - schnelle Stuhlpassage
 - Aspirin (niedrige Dosis)
 
+## Diagnostik/Früherkennung
 
+### Hämoccult-Test
 
-Diagnostik/Früherkennung des Kolon-Ca, Vor-/Nachteile d. einzelnen Methoden (Hämoccult, Koloskopie, Kapselendoskopie, Virtuelle Koloskopie)
+- Abstrich aus Stuhl
+- erfasst "verstecktes Blut" im Stuhl (ab ca. 20 ml/Tag)
+
+| Vorteile                | Nachteile                                                                                 |
+| ----------------------- | ----------------------------------------------------------------------------------------- |
+| einfach / nicht invasiv | falsch positiv bei Verzehr von rohem Fleisch<br>falsch negativ bei Einnahme von Vitamin C |
+### Koloskopie
+
+- Untersuchung d. Colons durch Endoskop
+
+| Vorteile                    | Nachteile    |
+| --------------------------- | ------------ |
+| genaue Durchsicht d. Colons | hoch-invasiv |
+| direkte Therapie möglich    | teuer        |
+### Kapselendoskopie
+
+- verschluckbare Kamerakapsel
+- passiver Transport durch den Darm (Peristaltik)
+- Vorbereitung d. Darms wie bei normaler Koloskopie nötig, damit Bilder auf der Kamera verwertbar sind
+
+| Vorteile                                                  | Nachteile                          |
+| --------------------------------------------------------- | ---------------------------------- |
+| nicht invasiv                                             | keine direkte Intervention möglich |
+| steigert Bereitschaft, an Darmkrebsscreening teilzunehmen |                                    |
+
+### Virtuelle Koloskopie
+
+- CT oder MRT
+- 3D-Modellierung d. Colons am Bildschirm
+
+| Vorteile                                                             | Nachteile                          |
+| -------------------------------------------------------------------- | ---------------------------------- |
+| nicht invasiv                                                        | sehr teuer (>500€)                 |
+| Sensitivität mittlerweile fast gleich hoch wie bei echter Koloskopie | keine Kassenleistung               |
+|                                                                      | keine direkte Intervention möglich |
+|                                                                      | bei CT: Strahlenbelastung          |
+
 
 Prinzip der Metastasierung (wohin?)
 

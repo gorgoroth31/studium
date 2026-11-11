@@ -181,13 +181,17 @@ Bei stetigen Daten können die Datenpunkte ($x_i$, $y_i$) sehr anschaulich in ei
 
 ### Kovarianz
 
-Die Kovarianz wird verwendet, um das Vorliegen eines linearen, monotonen Zusammenhangs zw. zwei Zufallsvariablen zu überprüfen
+Die Kovarianz wird verwendet, um das Vorliegen eines linearen, monotonen Zusammenhangs zw. zwei Zufallsvariablen zu überprüfen.
 
-TODO
+Die Formel zur Berechnung lautet:
+
+$$
+s_{xy} = \frac{\sum_{i=1}^n(x_i - \bar{x})*(y_i - \bar{y})}{n - 1}
+$$
 
 ### Korrelationskoeffizient nach Pearson
 
-Maß für den Grad d. **linearen Zusammenhanfs** zw. zwei min. intervallskalierten Merkmalen und gegeben durch:
+Maß für den Grad d. **linearen Zusammenhangs** zw. zwei min. intervallskalierten Merkmalen und gegeben durch:
 
 $$
 r_{xy} = \frac{\text{Kovarianz}}{\text{Produkt der Standardabweichungen}}
@@ -195,11 +199,17 @@ $$
 $$
 = \frac{\sum_{i=1}^n(x_i - \bar{x})*(y_i - \bar{y})}{\sqrt{\sum_{i=1}^n(x_i - \bar{x})^2 * \sqrt{\sum_{i=1}^n(y_i - \bar{y})^2}}}
 $$
+Es wird ein Wert zwischen -1 und 1 berechnet und die Zwischenräume eine entsprechene Korrelation aufzeigt:
 
+- Kovarianz = 1: **vollständige Korrelation**
+- 0 < Kovarianz < 1: **partielle Korrelation**
+- Kovarianz = 0: **vollständige Unkorrelation**
+- -1 < Kovarianz < 0: **partielle Antikorrelation**
+- Kovarianz = -1: **vollständige Antikorrelation**
 
 
 > [!tip] Tipp
-> Bei der Berechnung des Korrealtionskoeffizienten nach Pearson, und auch später bei der Linearen Regression, hilft es, folgende Tabelle aufzustellen, und für jeden Wert $x_i$ und $y_i$ die Werte in der Tabelle einzutragen
+> Bei der Berechnung des Korrelationskoeffizienten nach Pearson, und auch später bei der Linearen Regression, hilft es, folgende Tabelle aufzustellen, und für jeden Wert $x_i$ und $y_i$ die Werte in der Tabelle einzutragen
 
 | $x_i$           | $y_i$         | $x_i - \bar{x}$ | $y_i - \bar{y}$ | $(x_i - \bar{x})^2$ | $(y_i - \bar{y})^2$ | $(x_i - \bar{x})*(y_i - \bar{y})$ |
 | --------------- | ------------- | --------------- | --------------- | ------------------- | ------------------- | --------------------------------- |
