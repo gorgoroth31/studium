@@ -1,4 +1,5 @@
 {
   "cssTheme": "Things",
-  "accentColor": "#a824e6"
+  "accentColor": "#a824e6",
+  "showRibbon": true
 }

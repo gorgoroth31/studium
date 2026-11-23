@@ -901,8 +901,19 @@ Da ja noch Nährstoffe im Darm bleiben, bauen die Darmbakterien diese ab und bil
 - Vitamin C, Folsäure
 - schnelle Stuhlpassage
 - Aspirin (niedrige Dosis)
+Prinzip der Metastasierung (wohin?)
 
 ## Diagnostik/Früherkennung
+
+### Bedeutung d. Früherkennung
+- Therapie hat erhöhte Erfolgschancen, solange
+	- **kurative** Therapie noch ausreichend ist
+	- noch keine Metastasen vorliegen
+	- "nur" Darm**abschnitte** entfernt werden müssen und nicht der komplette Kolon (>70% Anage eines Enterostomas)
+- Kolon-Ca kann relativ gut durch Vorsorge behandelt werden:
+	- langsame Entwicklung
+	- gut erkennbare Vorstufen ([Kolonpolypen](#Kolonpolypen))
+	- vollständig heilbare Vorstufen
 
 ### Hämoccult-Test
 
@@ -943,9 +954,63 @@ Da ja noch Nährstoffe im Darm bleiben, bauen die Darmbakterien diese ab und bil
 |                                                                      | keine direkte Intervention möglich |
 |                                                                      | bei CT: Strahlenbelastung          |
 
+## Therapie
 
-Prinzip der Metastasierung (wohin?)
+### im Frühstadium
 
-Bedeutung d. Früherkennung
+- wenn Muscularis mucosae noch nicht überschritten ist
+- **Chirurgisch**:
+	- Entfernung der betroffenen Darmabschnitte
+	- Sicherheitsabstand (um hoffentlich alles zu entfernen)
+	- Entfernung d. umgebenen Lymphknoten
 
-Tumormarker (Definition, Nutzung zur Diagnostik)
+### bei weiterer Ausdehnung
+
+- zusätzlich Chemotherapie
+- vor OP = **neoadjuvant** -> Reduktion d. Tumorlast
+- nach OP = **adjuvant** -> Beseitigung von Tumorresten
+
+## Metastasierung 
+
+- wenn Krebs sich zu weit in das Bindegewebe "einfrisst", können über Lymph-/Blutsystem Krebszellen weitergetragen werden und sich an anderer Stelle ansiedeln
+- unkontrolliertes Wachstum der Ursprungskrebszellen (z.B. Darmzellen) in der Leber
+- zuerst Metastasierung in die Leber durch die *Pfortader*
+- dann in die Lunge über V. cava
+- bei Kolon-Ca liegen bei 25% d. Patienten bereits zum Zeitpunkt d. Diagnose Metastasen vor
+
+## Tumormarker
+
+- Proteine, im Blut nachweisbar
+- erhöhte Konzentration gibt Hinweis auf Tumor bzw. **Rezidiv**
+- i. d. R. nicht sensitiv/spezifisch genug für Erstdiagnose
+	-> daher nicht zur Diagnostik geeignet!
+- ABER: geeignet zur Verlaufskontrolle
+	- Tumormarker z.B. nach OP gesunken?
+	- regelmäßige Verlaufsbestimmung
+	- Wiederanstieg weist auf **Rezidiv** hin
+- Geeignet zur Wirksamkeitskontrolle z.B. einer adjuvanten Chemotherapie
+- Geeignet zur Abschätzung eines postoperativ verbliebenen Resttumors
+
+
+# Strahlenmedizin
+
+## Ionisierende Strahlung
+
+- Partikel oder elektromagnetische Wellen hoher Energie
+- Interaktion mit Gewebe: Elektronen werden aus der Atomhülle "geschlagen" (wie beim Billard)
+- Dadurch Bildung **freier Radikale**
+	- hoch reaktive Moleküle -> chem. Reaktion in der Zelle, egal wie
+	- Risiko einer direkten Zellschädigung (ggf. Zelltod)
+	- Risiko einer DNA-Schädigung
+	- 2
+
+
+Biologische Wirkung ionisierender Strahlung (Röntgen-, Alpha-, Beta-, Gammastrahlung)
+
+Typische Strahlungsquellen (natürlich, künstlich)
+
+Vor-/Nachteile diagnostischer Verfahren mit ionisierender Strahlung
+
+Schutzmaßnahmen vor ionisierender Strahlung
+
+# Ösophagus-Ca

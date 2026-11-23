@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "II/Medizin_2/Gastroenterologie.md",
+                "file": "II/Stochastik/Stochastik-Notizen.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Gastroenterologie"
+              "title": "Stochastik-Notizen"
             }
           }
         ]
@@ -160,42 +160,13 @@
             }
           },
           {
-            "id": "d5051ed1f50268e1",
+            "id": "746c9f7e8d4108fb",
             "type": "leaf",
             "state": {
               "type": "side-panel-control-view",
               "state": {},
               "icon": "viewIcon",
               "title": "Markdown Formatting Assistant"
-            }
-          },
-          {
-            "id": "bbf8aaa7cfe361c8",
-            "type": "leaf",
-            "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "II/Grundlagen der Medizintechnik/blutzucker/Allgemein.md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "Ausgehende Links"
-            }
-          },
-          {
-            "id": "8376a34a848f0245",
-            "type": "leaf",
-            "state": {
-              "type": "tag",
-              "state": {
-                "sortOrder": "frequency",
-                "useHierarchy": true,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-tags",
-              "title": "Tags"
             }
           }
         ],
@@ -219,8 +190,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7f0dac1e12ebc512",
+  "active": "efe468a413376e92",
   "lastOpenFiles": [
+    "II/Medizin_2/Gastroenterologie.md",
     "II/Stochastik/Stochastik-Notizen.md",
     "II/Grundlagen der Medizintechnik/blutzucker/Allgemein.md",
     "II/Grundlagen der Medizintechnik/blutzucker/code/test_gui.py",
@@ -233,7 +205,6 @@
     "II/Grundlassen der Medizintechnik/blutzucker",
     "II/Grundlassen der Medizintechnik",
     "II/Grundlagen der Medizintechnik/blutzucker/code/__pycache__/blutzucker_analyse.cpython-314.pyc.140439305470480",
-    "II/Medizin_2/Gastroenterologie.md",
     "II/Grundlagen der Medizintechnik/Grundlagen Medizintechnik.md",
     "img/histogramm 1.jpg",
     "img/histogramm.jpg",
