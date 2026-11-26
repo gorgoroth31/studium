@@ -168,6 +168,35 @@
               "icon": "viewIcon",
               "title": "Markdown Formatting Assistant"
             }
+          },
+          {
+            "id": "2c855fe71468e887",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "II/Stochastik/Stochastik-Notizen.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Ausgehende Links"
+            }
+          },
+          {
+            "id": "3615cab9001124a4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
           }
         ],
         "currentTab": 2
@@ -190,8 +219,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "efe468a413376e92",
+  "active": "7f0dac1e12ebc512",
   "lastOpenFiles": [
+    "img/Dichtefunktion.jpg",
+    "img/SmartSelect_20261126_154507_Samsung Notes.jpg",
+    "img/Verteilungsfunktion.jpg",
+    "img/SmartSelect_20261126_154349_Samsung Notes.jpg",
+    "img/SatzTotaleWK.png",
+    "img/Eingefügtes Bild.png",
     "II/Medizin_2/Gastroenterologie.md",
     "II/Stochastik/Stochastik-Notizen.md",
     "II/Grundlagen der Medizintechnik/blutzucker/Allgemein.md",
@@ -211,16 +246,13 @@
     "img/boxplot.jpg",
     "img/Pasted image 20261021151156.png",
     "img/Pasted image 20261021150316.png",
-    "Pasted image 20261021150233.png",
     "I/Medizin_1/Herz-Kreislauf.md",
     "II/Unbenannt.md",
     "I/Medizin_1/Bewegungsapparat.md",
-    "I/Medizin_1/Blutdruck_Diagramm.jpg",
     "auslands-aufenthalt.md",
     "README.md",
     "I/Einf_INF/Begriffe.md",
     "I/Medizin_1/Generelles.md",
-    "I/MEDKL/Generelles.md",
-    "I/Einf_INF/hausVomNikolaus.svg"
+    "I/MEDKL/Generelles.md"
   ]
 }

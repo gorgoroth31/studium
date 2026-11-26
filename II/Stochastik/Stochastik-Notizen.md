@@ -305,3 +305,143 @@ Es seien n und k natürliche Zahlen mit $k \leq n$. Dann wird der Binomialkoeffi
 $$P(A|B) = \frac{P(A \cap B)}{P(B)}$$
 
 oder umgeformt: $$P(A \cup B) = P(A|B) * P(B) = P(B | A) * P(A)$$ 
+### Beispiele
+
+Studierende schreiben einen Test:
+- T+: Der Test ist bestanden
+- T-: Der Test ist nicht bestanden
+
+Lediglich ein Teil der Studierenden hat sich auf den Test vorbereitet:
+- L+: Der Studierende hat gelernt
+- L-: Der Studierende hat nicht gelernt
+
+Wie groß ist die Wahrscheinlichkeit, dass
+- Der Studierende hat gelernt, wenn der Test bestanden ist -> **P(L+|T+)**
+- Der Studierende hat gelernt und der Test ist bestanden -> **P(L+** $\cap$ **T+)**
+- Der Test ist bestanden, wenn der Studierende gelernt hat -> **P(T+|L+)**
+- Falls der Studierende nicht gelernt hat, ist der Test bestanden -> **P(T+|L-)**
+
+> [!tldr] Kurz gesagt
+> Das, was im Hauptsatz steht, ist die **Bedingung B**. Das, was im kausalen Nebensatz steht ist die **Wahrscheinlichkeit von A**. Sollte kein kausaler Nebensatz vorhanden sein, lohnt es sich zu überlegen, ob eine andere Form der Verkettung vorliegt.
+
+
+## Stochastische Unabhängigkeit
+
+Zwei Ereignisse heißen (stochastisch) **unabhängig**, wenn $$P(A | B) = P(A)$$ gilt. Dann gilt auch $$P(B|A) = P(B)$$
+Hieraus folgt der **Multiplikationssatz**: 
+Seien A und B stochastisch unabhängig, so ist $P(A \cap B) = P(A) * P(B)$
+
+da $P(A \cap B) = P(A|B) * P(B) = P(A) * P(B)$
+
+## Satz der totalen Wahrscheinlichkeit
+
+$$P(B) = P(B \cap A) + P(B \cap \bar{A}) = P(B|A) * P(A) + P(B|\bar{A}) * P(\bar{A})$$
+
+![[SatzTotaleWK.png]]
+
+### Beispiel Fabrik
+
+In einer Fabrik stehen 3 Maschinen mit unterschiedlicher Kapazität zur Verfügung:
+- Maschine 1, prod. 50% aller Teile, Fehlerrate 0,1%
+- Maschine 2, prod. 30% aller Teile, Fehlerrate 0,25%
+- Maschine 3, prod. 20% aller Teile, Fehlerrate 0,5%
+
+Wir bezeichnen folgende Ereignisse:
+- $M_i$: Maschine i wird zur Produktion eingesetzt (i=1,2,3) (ersetzt A und B)
+- $F$: ein fehlerhaftes Teil wird produziert (gesuchte WK)
+
+Frage: Wie groß ist die Wahrscheinlichkeit, ein fehlerhaftes Teil zu erhalten?
+
+(berechnet werden die Wahrscheinlichkeiten, dass ein Teil fehlerhaft ist, *wenn* es aus Maschine i kommt, multipliziert mit der Wahrscheinlichkeit, dass ein Teil aus Maschine i kommt => Addition aller Maschinen)
+
+$$P(F) = P(M_1) * P(F|M_1) + P(M_2) * P(F|M_2) + P(M_3) * P(F|M_3)$$
+
+Ergebnis: 0.225%
+
+## Satz von Bayes
+
+Dient der Bestimmung der bedingten Wahrscheinlichkeit $P(A|B)$, wenn die umgekehrte Wahrscheinlichkeit $P(B|A)$ bekannt ist.
+
+$$P(A|B) = \frac{P(B|A) * P(A)}{P(B)}$$
+
+# Diskrete Zufallsvariablen
+
+> [!definition] Definition
+> $X: \Omega -> \mathbb{R}$ heißt diskret, falls $X$ endlich ist, oder abzählbar viele Werte annimmt
+
+## Beispiele
+
+### Einmaliges Werfen eines Laplace-Würfels
+
+X = "Augenzahl"
+
+| $x_i$   | 1               | 2               | 3               | 4               | 5               | 6               |
+| ------- | --------------- | --------------- | --------------- | --------------- | --------------- | --------------- |
+| $$P_i$$ | $$\frac{1}{6}$$ | $$\frac{1}{6}$$ | $$\frac{1}{6}$$ | $$\frac{1}{6}$$ | $$\frac{1}{6}$$ | $$\frac{1}{6}$$ |
+
+### Zweimaliges Werfen eines Laplace-Würfels
+
+X = "Summe der Augenzahlen"
+
+| $x_i$   | 2                | 3                | 4                | 5                | 6                | 7                | 8                | 9                | 10               | 11               | 12               |
+| ------- | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
+| $$P_i$$ | $$\frac{1}{36}$$ | $$\frac{2}{36}$$ | $$\frac{3}{36}$$ | $$\frac{4}{36}$$ | $$\frac{5}{36}$$ | $$\frac{6}{36}$$ | $$\frac{5}{36}$$ | $$\frac{4}{36}$$ | $$\frac{3}{36}$$ | $$\frac{2}{36}$$ | $$\frac{1}{36}$$ |
+
+## Dichte
+
+Die **Dichtefunktion** (kurz: Dichte) von $X$ ist gegeben durch die Funktion $f: \mathbb{R} -> [0,1]$ mit $$f(X) =
+  \begin{cases}
+    P(X = x_i) = p_i       & \quad \text{, falls } x = x_i \in \left\{x_1, x_2, ...\right\} \\
+    0  & \quad \text{,sonst} 
+  \end{cases}
+  $$
+Die Dichte gibt für jeden Wert einer diskreten Zufallsvariablen $X$ an, mit welcher Wahrscheinlichkeit dieser auftritt. Außerdem ist die Summe aller Wahrscheinlichkeiten 1. Daraus folgt: $0 \leq f(x) \leq 1$ und $\displaystyle\sum_{i \geq 1}{} p_i = 1$
+
+<p align="center">
+<img src="./../../img/Dichtefunktion.jpg" width="50%" align="center"/>
+</p>
+
+## Verteilung
+
+Die **Verteilungsfunktion** (kurz: Verteilung) von $X$ ist die Funktion $F: \mathbb{R} -> [0,1]$ mit $$F(X) = P(X \leq x) = \displaystyle\sum_{i:x_i \leq x}^{} f(x_i) = \displaystyle\sum_{i:x_i \leq x}^{} P(X = x_i) = \displaystyle\sum_{i:x_i \leq x}^{} p_i$$
+Die Verteilung gibt jür jeden Wert der Zufallsvariablen $X$ an, mit welcher Wahrscheinlichkeit ein Wert kleiner oder gleich diesem ist: $P(X \leq x)$. Für die Verteilung $F(X)$ gilt:
+$$f(X) =
+  \begin{cases}
+    1,       & \quad x \geq max(x_i) \\
+    0,  & \quad x \leq min(x_i) 
+  \end{cases}
+  $$
+  $F(X)$ ist eine monoton wachsende, rechtsseitig stetige Treppenfunktion mit Wertebereich von 0 bis 1.
+
+<p align="center">
+<img src="./../../img/Verteilungsfunktion.jpg" width="50%" align="center"/>
+</p>
+
+## Erwartungswert
+
+Der Erwartungswert ist eine Maßzahl für das Zentrum einer Verteilung und ist definiert als gewichtetes arithmetisches Mittel: $$E(X) = \mu = \displaystyle\sum_{i \geq 1} x_i * f(x_i)$$
+### Beispiel 2-maliges Würfeln
+
+(Werte s.o.)
+
+$$\mu = 2 * \frac{1}{36} + 3 * \frac{2}{36} + 4 * \frac{3}{36} + 5 * \frac{4}{36} + 6 * \frac{5}{36} + 7 * \frac{6}{36} + \break 8 * \frac{5}{36} + 9 * \frac{4}{36} + 10 * \frac{3}{36} + 11 * \frac{2}{36} + 2 * \frac{1}{36} + 12 * \frac{1}{3} = 7$$
+### Rechenregeln
+
+Für **lineare Transformationen** von Erwartungswerten glt insbesondere: $$E(aX + b) = aE(X) + b \break \break E(a) = a \break \break E(X + Y) = E(X) + E(Y)$$
+### Symmetrische Verteilung
+
+ Eine Verteilung heißt **symmetrisch** um $c$, wenn die Wahrscheinlichkeitsfunktion $f(x)$ symmetrisch um $c$ ist, d.h. $f(c - x) = f(c+x)$. $c$ bildet hierbei das **Spiegelzentrum**
+
+Der Erwartungswert bei einer symmetrischen Verteilung ergibt $c$.
+
+
+## Quantile und Median
+
+Der Wert $x_p$ mit $0 < p < 1$, wobei $$P(X \leq x_p) = F(x_p) \ge p \text{ und } P(x \ge x_p) \ge 1 - p$$ heißt $p$-Quantil.
+
+Falls $p = 0.5$, ist $x_{0.5}$ der Median.
+
+## Varianz und Standardabweichung
+
+Sei $X$ eine diskrete Zufallsvariable mit dem Erwartungswert $\mu = E(X)$, so ist die **Varianz** von X definiert als: $$\sigma^2 = Var(X) = E((X - \mu)^2) \break = E(X^2) - \mu^2$$
+Die **Standardabweichung (Streuung)** von X ist definiert als $$\sigma = +\sqrt{Var(X)}$$
