@@ -461,7 +461,6 @@ Sei $X$ eine Zufallsvariable und $a,b$ reelle Zahlen, so gilt $$Var(a * X +b) = 
 #### Summe von unabhängigen Zufallsvariablen
 
 Seien $X$ und $Y$ unabhängige Zufallsvariablen, so gilt $$Var(X + Y) = Var(X) + Var(Y)$$
-
 ## Spezielle diskrete Verteilungen
 
 ### Bernoulli-Verteilung
@@ -522,6 +521,10 @@ Sei $X$ die Anzahl der Mädchen und $p$ die Wahrscheinlichkeit ein Mädchen zu b
 ### Diskrete Gleichverteilung
 
 Eine Zufallsvariable $X$ heißt **diskret gleichverteilt** auf dem Träger, $T_X = \{x_1, x_2, ..., x_n\}$, wenn für alle $i = 1, ..., k$ gilt $$p_i = P(X = x_i) = \frac{1}{k}$$, d.h. wenn jedes $X$ gleich wahrscheinlich ist.
+
+**Spezialfall**:
+
+Eine Zufallsvariable $X$ ist gleichverteilt auf den natürlichen Zahlen bis $k$, falls gilt $T_X = \{1, 2, 3, ..., k - 1, k\}$ und $p_i = P(X = x_i) = \frac{1}{k}$
 
 Es gilt dann:
 - $E(X) = \frac{k + 1}{2}$
