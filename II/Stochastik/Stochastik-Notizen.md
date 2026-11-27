@@ -285,6 +285,10 @@ Die **Kombinatorik** beschäftigt sich mit der Anzahl der möglichen Anordnungen
 ### Binomialkoeffizient
 
 Es seien n und k natürliche Zahlen mit $k \leq n$. Dann wird der Binomialkoeffizienz (gesprochen als "n über k") definiert als: $$\binom{n}{k} = \frac{n!}{k!(n-k)!}$$
+> [!hint] Hinweis
+> Auf dem Taschenrechner lässt sich der Binomialkoeffizient mit \[n\] \[SHIFT\] \[DIVIDE\] \[k\] berechnen
+
+
 
 ### Vier Grundaufgaben der Kombinatorik
 
@@ -443,5 +447,114 @@ Falls $p = 0.5$, ist $x_{0.5}$ der Median.
 
 ## Varianz und Standardabweichung
 
-Sei $X$ eine diskrete Zufallsvariable mit dem Erwartungswert $\mu = E(X)$, so ist die **Varianz** von X definiert als: $$\sigma^2 = Var(X) = E((X - \mu)^2) \break = E(X^2) - \mu^2$$
+Sei $X$ eine diskrete Zufallsvariable mit dem Erwartungswert $\mu = E(X)$, so ist die **Varianz** von X definiert als: $$\sigma^2 = Var(X) = E((X - \mu)^2) \break\break = E(X^2) - \mu^2 \break\break = E(X^2) - (E(X))^2 $$
 Die **Standardabweichung (Streuung)** von X ist definiert als $$\sigma = +\sqrt{Var(X)}$$
+### Beispiel
+
+Beim einmaligen Würfeln sei X die Augenzahl des Würfeln, Es ist $$x_1 = 1, x_2 = 2, ... , x_6 = 6$$ und $$p_i = P(X = x_i) = P(X=i) = \frac{1}{6}$$
+Wir berechnen nun die Varianz von X: $$Var(X) = E(x^2) - (E(x))^2 = \frac{1}{6} * 1^2 + \frac{1}{6} * 2^2 + \frac{1}{6} * 3^2 + \frac{1}{6} * 4^2 + \frac{1}{6} * 5^2 + \frac{1}{6} * 6^2 - 3,5^2 \break = 15,17 - 12,25 = \frac{35}{12} \break\break \text{somit gilt: } \sigma = \sqrt{\frac{35}{12}}$$
+### Rechenregeln
+
+#### Varianz einer linearen Funktion
+
+Sei $X$ eine Zufallsvariable und $a,b$ reelle Zahlen, so gilt $$Var(a * X +b) = a^2*Var(X) \break\break Var(b) = 0\break\break Var(X + b) = Var(X) \break\break Var(a * X) = a^2*Var(X)$$
+#### Summe von unabhängigen Zufallsvariablen
+
+Seien $X$ und $Y$ unabhängige Zufallsvariablen, so gilt $$Var(X + Y) = Var(X) + Var(Y)$$
+
+## Spezielle diskrete Verteilungen
+
+### Bernoulli-Verteilung
+
+**Motivation:**
+- Ein Bernoulli-Experiment hat zwei mögliche Ausgänge: Erfolg oder Misserfolg
+- Hierfür gibt es feste Wahrscheinlichkeiten: $p$ für Erfolg und $1  - p$ für Misserfolg
+- Die Zufallsvariable $X$ mit $$X =
+  \begin{cases}
+    1,       & \quad \text{mit Wahrscheinlichkeit }p \\
+	0,       & \quad \text{mit Wahrscheinlichkeit } 1 - p
+  \end{cases}
+  $$ ist Bernoulli verteilt und es gilt $T_X$ = {0, 1}
+
+**Beispiel**: Münzwurf, $p = 0.5$
+
+Sei $X$ eine Zufallsvariable, die die Werte 0 und 1 annehmen kann.
+Sei $p \in (0,1)$ mit $P(X = 1) = p$. Dann heißt $X$ **bernoulli-verteilt** mit Parameter $p$.
+
+Man schreibt: $X \sim Ber(p)$ 
+
+Es gilt:
+- $E(X) = p$
+- $Var(X) = p * (1 - p)$
+
+### Binomialverteilung
+
+**Motivation**
+- $n$ unabhängige Wiederholungen eines Bernoulli-Experiments $X_1, ... , X_n$ 
+- Die Zufallsvariable $X = X_1 + ... + X_n$, welche die Anzahl der Erfolge aus $n$ Bernoulli-Experimenen angibt, folgt dann einer Binomialverteilung
+- Eine binomialverteilte Zufallsvariable $X$ hat $n + 1$ mögliche Ausgänge:
+	- 0 Erfolge, 1 Erfolge, 2 Erfolge, ..., $n$ Erfolge
+
+Eine Zufallsvariable X heißt **binomialverteilt** mit den Paramtern $n$ und $p$, falls $$P(X = k) = \binom{n}{k}p^k(1-p)^{n-k}$$ für k = 0, 1, 2, ..., $n$
+Man schreibt: $X \sim Bin(n, p)$ 
+
+Es gilt:
+- $E(X) = n * p$
+- $Var(X) = n * p * (1-p)$ 
+
+#### Beispiel
+
+Wie wahrscheinlich ist es, dass eine Familie mit 3 Kindern genau 0, 1, 2 oder 3 Mädchen hat?
+
+Sei $X$ die Anzahl der Mädchen und $p$ die Wahrscheinlichkeit ein Mädchen zu bekommen, welche gerade 0.487 sei.
+
+**Herleitung**:
+- $k$ Erfolge = $k$ Mädchen = {0, 1, 2, 3}
+- $n$ = 3
+- $p$ = 0.487
+
+**In Formel einsetzen**
+- $P(X = 0)$: $\binom{3}{0}* 0.487^0 * (1-0.487)^{3-0} = 0.14$
+- $P(X = 1)$: $\binom{3}{1}* 0.487^1 * (1-0.487)^{3-1} = 0.38$
+- $P(X = 2)$: $\binom{3}{2}* 0.487^2 * (1-0.487)^{3-2} = 0.37$
+- $P(X = 3)$: $\binom{3}{3}* 0.487^3 * (1-0.487)^{3-3} = 0.12$
+
+### Diskrete Gleichverteilung
+
+Eine Zufallsvariable $X$ heißt **diskret gleichverteilt** auf dem Träger, $T_X = \{x_1, x_2, ..., x_n\}$, wenn für alle $i = 1, ..., k$ gilt $$p_i = P(X = x_i) = \frac{1}{k}$$, d.h. wenn jedes $X$ gleich wahrscheinlich ist.
+
+Es gilt dann:
+- $E(X) = \frac{k + 1}{2}$
+- $Var(X) = \frac{k^2 - 1}{12}$
+
+### Poisson-Verteilung
+
+**Motivation**:
+- Die Poisson-Verteilung eignet sich um Zählvorgänge zu beschreiben
+- Dabei werden Ereignisse gezählt, die innerhalb eines bestimmten, fest vorgegebenen Zeitraums auftreten.
+- Die mögliche Anzahl der Ereignisse ist nicht nach oben beschränkt, d.h. beliebige ganzzahlige Werte können angenommen werden
+- Die Poisson-Verteilung modelliert seltene Ereignisse, d.h. die Wahrscheinlichkeit, dass ein Ereignis in einem sehr kleinen Intervall eintritt, ist ebenfalls klein
+- Beispiele sind: Seltene Erkrankungen, Schaden- oder Fehlermeldungen
+
+Eine Zufallsvariable $X$ heißt **Poisson-verteilt** mit dem Parameter $\lambda > 0$, falls $$P(X = k) = \frac{e^{- \lambda} \lambda^k}{k!}$$
+für $k = 0, 1, 2, ...$
+
+Man schreibt $X \sim Poi(\lambda)$
+
+Es gilt:
+- $E(X) = \lambda$
+- $Var(X) = \lambda$
+
+- Der Parameter $\lambda$ heißt (Intensitäts- oder Zähl-)Rate
+- Die Varianz einer Poisson-verteilten Zufallsvariable ist gleich ihrem Erwartungswert und werden durch den Parameter $\lambda$ beschrieben, d.h. $E(X) = Var(X) = \lambda$
+- Die Poisson-Verteilung lässt sich als Grenzverteilung der Binomialverteilung auffassen. Dabei definiert man $\lambda = n * p$ und lässt $n -> \infty$ und $p -> 0$ gehen, so ergibt sich für die binomialverteilte Zufallsvariable $X$ eine Poisson-Verteilung $Poi(\lambda)$ 
+
+#### Beispiel
+
+Das Eintreffen von Kunden an einer Tankstelle wird als Poisson-verteilt angenommen. Im Mittel treffen pro Stunde 6 Autos ein. Hieraus ergibt sich für den Parameter der Poisson-Verteilung $\lambda = 6$.
+
+Wir berechnen die Wahrscheinlichkeit, dass innerhalb einer Stunde mindestens ein Auto eintrifft
+
+$X \sim Poi(\lambda = 6), P(X = k) = \frac{e^{- \lambda} \lambda^k}{k!}$
+
+$(P(X \ge 1) = 1 - P(X = 0)) = 1 - \frac{e^{-6} * 6^0}{0!} = 0.998$

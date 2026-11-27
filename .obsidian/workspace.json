@@ -160,16 +160,6 @@
             }
           },
           {
-            "id": "746c9f7e8d4108fb",
-            "type": "leaf",
-            "state": {
-              "type": "side-panel-control-view",
-              "state": {},
-              "icon": "viewIcon",
-              "title": "Markdown Formatting Assistant"
-            }
-          },
-          {
             "id": "2c855fe71468e887",
             "type": "leaf",
             "state": {
@@ -196,6 +186,16 @@
               },
               "icon": "lucide-tags",
               "title": "Tags"
+            }
+          },
+          {
+            "id": "f341563e7cd23424",
+            "type": "leaf",
+            "state": {
+              "type": "side-panel-control-view",
+              "state": {},
+              "icon": "viewIcon",
+              "title": "Markdown Formatting Assistant"
             }
           }
         ],
