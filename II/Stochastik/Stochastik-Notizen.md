@@ -247,7 +247,7 @@ $$
 - **Zufallsexperiment/Zufallsvorgang**: Hierbei handelt es sich um ein Experiment,
 	- das nach einer ganz bestimmten Vorschrift (mit/ohne Zurücklegen) ausgeführt wird,
 	- unter gleichen Bedingungen beliebig oft wiederholbar ist und
-	- dessen Ergebnis ungewiss ist und nicht exakt orausgesagt werden kann
+	- dessen Ergebnis ungewiss ist und nicht exakt vorausgesagt werden kann
 - **Elementarereignis $\omega$**: $\omega_{1}$ = "Kopf" und $\omega_{2}$ = "Zahl"
 - **Ergebnisraum $\Omega$ (Gesamtraum)**: $\Omega$ = {"Kopf", "Zahl"}
 - Ergebnis $A \subseteq \Omega$: A = {"Kopf"} (bzw. A ist gerade -> A = {2, 4, 6})
@@ -561,3 +561,54 @@ Wir berechnen die Wahrscheinlichkeit, dass innerhalb einer Stunde mindestens ein
 $X \sim Poi(\lambda = 6), P(X = k) = \frac{e^{- \lambda} \lambda^k}{k!}$
 
 $(P(X \ge 1) = 1 - P(X = 0)) = 1 - \frac{e^{-6} * 6^0}{0!} = 0.998$
+
+
+# Stetige Zufallsvariablen
+
+Ab jetzt können die Ausprägungen des Zufallsexperiments unendlich viele Werte annehmen.
+
+**Beispiel**: Glücksrad
+- Diskrete Zufallsvariablen: das Glücksrad ist in $n$ (unterschiedlich oder gleich große) Bereiche aufgeteilt
+- Stetige Zufallsvariablen: die Zahl, die beim drehen rauskommt, ist die Länge des Kreisumfangs vom Anfang bis zum Ergebnis
+
+-> Alle Werte, die bei diskreten Zufallsvariablen durch Summen ausgedrückt wurden, werden jetzt durch eine Fläche beschrieben 
+
+**TODO**: ganz am Ende von diesem Kapitel eine Übersicht erstellen, die den Unterschied von stetigen zu diskreten Werten genauer beschreibt
+
+## Dichte
+
+Die **(Wahrscheinlichkeits-)Dichte** von $X$ wird durch eine Funktion $f(x)$ beschrieben, für die gilt: $$P(a \le X \le b) = \int\limits_a^b f(x)dx$$
+<p align="center">
+<img src="./../../img/stetige_dichtefunktion.jpg" width="50%" align="center"/>
+</p>
+
+
+## Verteilung
+
+Die **Verteilungsfunktion** $F(x)$ der Zufallsvariable $X$ ist gegeben durch das Integral $$F(x) = P(X \le x) = \int\limits_{- \infty}^x f(y)dy$$
+<p align="center">
+<img src="./../../img/stetige_verteilungsfunktion.jpg" width="50%" align="center"/>
+</p>
+
+## Dichte und Verteilung mit zwei Grenzen
+
+<p align="center">
+<img src="./../../img/stetigedichteundverteilung.jpg" width="66%" align="center"/>
+</p>
+
+> [!summary] Zusammenfassung
+> Merke: Die Verteilungsfunktion ist die **Stammfunktion** der Dichte
+
+
+## Unabhängigkeit
+
+Zwei stetige Zufallsvariablen $X$ und $Y$ sind **unabhängig**, wenn fr alle $x \in \mathbb{R}$ und $y \in \mathbb{R}$ gilt: $$P(X \le x, Y \le y) = P(X \le x) * P(Y \le y) = F_X(x) * F_Y(y)$$
+## Erwartungswert 
+
+Der **Erwartungswert** $E(X)$ einer stetigen Zufallsvariablen $X$ mit der Dichte $f(x)$ ist $$\mu = E(X) = \int\limits_{- \infty}^{+\infty} x f(x) dx$$
+### Eigenschaften des Erwartungswertes
+
+1. **Konstante**: Sei $a \in \mathbb{R}$, so gilt $E(a) = a$
+2. **Transformation**: Sei $X$ eine stetige Zufallsvariable und $g(x)$ eine reelle Funktion. Dann gilt für $Y = g(X)$: $$E(Y) = E(g(X)) = \int\limits_{- \infty}^{+ \infty} g(x) f(x) dx$$
+3. **Lineare Transformation**: Seien $a, b \in \mathbb{R}$, so gilt für $Y = a X + b$ $$E(Y) = E(aX +b) = aE(X) + b$$
+4. **Additivität**: Für zwei Zufallsvariablen $X$ und $Y$ gilt: $$E(X+Y) = E(X) + E(Y)$$
