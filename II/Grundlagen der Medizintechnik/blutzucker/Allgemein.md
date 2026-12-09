@@ -16,7 +16,7 @@ Sensor Libre3 sendet über BLE Daten alle 60 sek ans mobile Endgerät
 # Exkurs Diabetes Metabolic Simulator
 
 - Matlab/Simulink as replacement for animal trials
-- quasi eigene Bauchspeicheldrüse über Algorithmus, der Blutzucker misst und Signal an Insulin-Pumpe abgibt
+- quasi eigene Bauchspeicheldrüse über Algorithmus, der Blutzucker misst und gibt Signal an Insulin-Pumpe ab
 - LT1-Projekt als OSS, das im Browser läuft
 - [lt1.org](http://lt1.org)
 - Im Bereich Simulation, intelligente Auswertung Profs ansprechen nach Arbeiten 

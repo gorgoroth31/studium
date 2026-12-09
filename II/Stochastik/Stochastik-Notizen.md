@@ -199,7 +199,7 @@ $$
 $$
 = \frac{\sum_{i=1}^n(x_i - \bar{x})*(y_i - \bar{y})}{\sqrt{\sum_{i=1}^n(x_i - \bar{x})^2 * \sqrt{\sum_{i=1}^n(y_i - \bar{y})^2}}}
 $$
-Es wird ein Wert zwischen -1 und 1 berechnet und die Zwischenräume eine entsprechene Korrelation aufzeigt:
+Es wird ein Wert zwischen -1 und 1 berechnet und die Zwischenräume zeigen eine entsprechende Korrelation auf:
 
 - Kovarianz = 1: **vollständige Korrelation**
 - 0 < Kovarianz < 1: **partielle Korrelation**
@@ -585,7 +585,7 @@ Die **(Wahrscheinlichkeits-)Dichte** von $X$ wird durch eine Funktion $f(x)$ bes
 
 ## Verteilung
 
-Die **Verteilungsfunktion** $F(x)$ der Zufallsvariable $X$ ist gegeben durch das Integral $$F(x) = P(X \le x) = \int\limits_{- \infty}^x f(y)dy$$
+Die **Verteilungsfunktion** $F(x)$ der Zufallsvariable $X$ ist gegeben durch das Integral $$F(x) = P(X \le x) = \int\limits_{- \infty}^x f(y) \; dy$$
 <p align="center">
 <img src="./../../img/stetige_verteilungsfunktion.jpg" width="50%" align="center"/>
 </p>
@@ -596,19 +596,21 @@ Die **Verteilungsfunktion** $F(x)$ der Zufallsvariable $X$ ist gegeben durch das
 <img src="./../../img/stetigedichteundverteilung.jpg" width="66%" align="center"/>
 </p>
 
-> [!summary] Zusammenfassung
-> Merke: Die Verteilungsfunktion ist die **Stammfunktion** der Dichte
+> [!summary] Merke
+> Die Verteilungsfunktion ist die **Stammfunktion** der Dichte
 
 
 ## Unabhängigkeit
 
-Zwei stetige Zufallsvariablen $X$ und $Y$ sind **unabhängig**, wenn fr alle $x \in \mathbb{R}$ und $y \in \mathbb{R}$ gilt: $$P(X \le x, Y \le y) = P(X \le x) * P(Y \le y) = F_X(x) * F_Y(y)$$
+Zwei stetige Zufallsvariablen $X$ und $Y$ sind **unabhängig**, wenn für alle $x \in \mathbb{R}$ und $y \in \mathbb{R}$ gilt: $$P(X \le x, Y \le y) = P(X \le x) * P(Y \le y) = F_X(x) * F_Y(y)$$
 ## Erwartungswert 
 
-Der **Erwartungswert** $E(X)$ einer stetigen Zufallsvariablen $X$ mit der Dichte $f(x)$ ist $$\mu = E(X) = \int\limits_{- \infty}^{+\infty} x f(x) dx$$
+Der **Erwartungswert** $E(X)$ einer stetigen Zufallsvariablen $X$ mit der Dichte $f(x)$ ist $$\mu = E(X) = \int\limits_{- \infty}^{+\infty} x \; f(x) \; dx$$
 ### Eigenschaften des Erwartungswertes
 
 1. **Konstante**: Sei $a \in \mathbb{R}$, so gilt $E(a) = a$
-2. **Transformation**: Sei $X$ eine stetige Zufallsvariable und $g(x)$ eine reelle Funktion. Dann gilt für $Y = g(X)$: $$E(Y) = E(g(X)) = \int\limits_{- \infty}^{+ \infty} g(x) f(x) dx$$
+2. **Transformation**: Sei $X$ eine stetige Zufallsvariable und $g(x)$ eine reelle Funktion. Dann gilt für $Y = g(X)$: $$E(Y) = E(g(X)) = \int\limits_{- \infty}^{+ \infty} g(x) \; f(x) \; dx$$
 3. **Lineare Transformation**: Seien $a, b \in \mathbb{R}$, so gilt für $Y = a X + b$ $$E(Y) = E(aX +b) = aE(X) + b$$
 4. **Additivität**: Für zwei Zufallsvariablen $X$ und $Y$ gilt: $$E(X+Y) = E(X) + E(Y)$$
+5. **Symmetrische Verteilung**: Ist die Dichte $f(x)$ symmetrisch um den Punkt $c$, d.h. $f(c -x) = f(c + x)$ für alle $x$, so ist $$E(X) = c$$
+

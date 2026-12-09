@@ -103,3 +103,43 @@ Ich brauch liste von intervall zu intervall und wie viel zeit
 - Banane 20g Kohlenhydrate
 - Traubenzucker 26g
 - wie lange die Messung?
+
+# Beschleunigung
+
+- Center of mass Sensor
+
+## Versuch
+
+Fragestellung: Wie oft wippe ich mit den Beinen in einer Stunde (%-Satz)? Habe ich ein Bein, das mehr wippt?
+Erweitert: Messung in verschiedenen Vorlesungen -> haben die unterschiedlichen Vorlesungen Einfluss auf Wipp-Verhalten?
+
+Kontrolle:
+
+Verwendete Sensoren: Shimmer3R GSR+ von der Hochschule gestellt
+
+Ideen:
+- Koffeinkonsum erkennbar? -> In Zwischenpause von Medizin muss ich Kaffee holen
+
+### Protokoll
+
+- Sensor 1 kommt an linken Knöchel
+- Sensor 2 kommt an rechten Knöchel
+- zu Vorlesungsanfang Messung beginnen
+- an Vorlesungsende Messung beenden
+
+### Auswertung
+
+Auswertung in eigens geschriebener Anwendung, in der entweder nur eine Messung analysiert wird, oder zwei Messungen miteinander verglichen werden können
+
+Anzeige:
+- in der linken Hälfte/$\frac{3}{4}$ d. Bildschirms ist der Graph und auf der rechten Seite werden verschiedene Daten dargestellt
+	- Graph: kann auf Zeitfenster eingeschränkt werden (in Minuten)
+	- Datenanzeige: wie viele Minuten wurde insgesamt gewippelt? Prozentsatz der gesamten Zeit?
+
+CSV:
+- 256 Messungen in einer Sekunde, bzw. Automatische Erkennung anhand d. Timestamps
+
+Zu erörtern:
+- Wie wird Wippen erkannt? -> in Ruhe kau BeschlSensitivitäts-Einstellung in der App?
+- Wie sehen die Daten aus? -> shimmer/sample.csv
+- Herzfrequenz über Fourier auswerten

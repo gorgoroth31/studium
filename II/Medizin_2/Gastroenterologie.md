@@ -992,25 +992,22 @@ Prinzip der Metastasierung (wohin?)
 - Geeignet zur Abschätzung eines postoperativ verbliebenen Resttumors
 
 
-# Strahlenmedizin
-
-## Ionisierende Strahlung
-
-- Partikel oder elektromagnetische Wellen hoher Energie
-- Interaktion mit Gewebe: Elektronen werden aus der Atomhülle "geschlagen" (wie beim Billard)
-- Dadurch Bildung **freier Radikale**
-	- hoch reaktive Moleküle -> chem. Reaktion in der Zelle, egal wie
-	- Risiko einer direkten Zellschädigung (ggf. Zelltod)
-	- Risiko einer DNA-Schädigung
-	- 2
-
-
-Biologische Wirkung ionisierender Strahlung (Röntgen-, Alpha-, Beta-, Gammastrahlung)
-
-Typische Strahlungsquellen (natürlich, künstlich)
-
-Vor-/Nachteile diagnostischer Verfahren mit ionisierender Strahlung
-
-Schutzmaßnahmen vor ionisierender Strahlung
-
 # Ösophagus-Ca
+
+## Schleimhautaufbau
+
+- mehrschichtiges unverhorntes Plattenepithel
+  -> nur Transport, keine Verdauungsfunktion!
+- Dünndarm im Vergleich: besteht aus Zotten (einschichtig)
+
+## TNM-Schema
+
+
+| T (Primär-Tumor)                                                             | N (Node, Lymphknoten)                                    | M (Metastase)                                                  |
+| ---------------------------------------------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------------- |
+| **T0**: kein Tumor (z.B. nach neoadjuvanter Chemotherapie)                   | **N0**: kein Befall angrenzender Lymphknoten             | **M0**: keine Anzeichen für Fernmetastasen                     |
+| **Tis**: Tumor "in situ" = noch keine Überschreitung der inneren Schleimhaut | **N1**: Befall unmittelbar benachbarter Lymphknoten      | **M1**: Vorhandensein von Fernmetastasen                       |
+| **T1**: keiner Tumor                                                         | **N2-3**: Befall zunehmend weiter entfernter Lymphknoten | **Zusätzliche Bezeichnungen**                                  |
+| **T2-3**: zunehmende lokale Ausdehnung                                       | **NX**: keine Aussage über Lymphknotenbefall möglich     | c: clinical (basierend auf klin. Befunden)                     |
+| **T4**: Ausdehnung in andere Organe hinein                                   |                                                          | p: pathology (basierend auf Patho-Befunden, z.B. OP-Präparate) |
+| **TX**: keine Aussage über Primärtumor möglich                               | *Beispiel*: pT1pN1cM0                                    | a: autopsy (basierend auf Autopsiebefund)                      |
