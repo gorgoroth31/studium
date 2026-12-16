@@ -309,9 +309,43 @@ vor.
 
 ### Unspezifische Abwehr
 
-Unspezifische Abwehr: Äußere Barrieren
+- **Lysozym** in Sekreten
+- **Schleim** und **Flimmerhärchen** in Atemwegen
+- Haut
+- **Talgdrüsensekrete** auf der Haut
+- Magensäure
+- kommensale Keime in Darm und Vagina
+- **Spermin**: in der Samenflüssigkeit
 
-Ablauf und Aufgabe/Funktion d. lokalen entzündlichen Reaktion
+## Lokale Entzündungen
+
+### Ablauf
+
+#### Hyperämie (Rubor, Calor)
+
+- Mehrdurchblutung d. betroffenen Gewebes
+
+#### Exsudation (Tumor, Dolor, Functio laesa)
+
+- Steigerung der Durchlässigkeit der lokalen Blutgefäße
+- Austritt von Blutplasma ins Gewebe (dass Leukys zur Entzündungsstelle kommen)
+
+#### Emigration d. Leukozyten ins Gewebe
+
+- Anlockung d. Leukozyten durch chemische Reize
+- Durchwanderung d. Blutgefäßwand
+
+### Funktion
+
+V.a. durch **Hyperämie**:
+  => Vermehrte Bereitstellung von Antikörpern und Abwehrzellen am Ort des Bedarfs
+  => Bessere Bekämpfung der Infektion vor Ort: Temperaturanstieg -> Enzymaktivität $\Uparrow$
+  => Verdünnung toxischer Substanzen
+  => Verhinderung d. Ausbreitung d. Erreger (z.B. durch Fibrin)
+
+Leukozyten bekämpfen Erreger
+
+## Unspezifische Abwehrzellen
 
 Funktion und Fähigkeiten d. unspezifischen Abwehrzellen
 
